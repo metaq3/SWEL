@@ -24,4 +24,4 @@ Still, when I finish this up, you would able to use it as you like.
 
 I'm far from completing this project, but I enjoy documenting my progress so everyone, including me, can see what I went through to create it all.
 
-Nothing to see here for now, but you can checkout other branches of this project.
+- [Tokenizer](./docs/tokenizer.md)
